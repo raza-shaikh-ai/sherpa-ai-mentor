@@ -172,13 +172,7 @@ Sherpa was built for the iMocha track, problem statement **IM-05: Codebase Mento
 
 </details>
 
-## Credits
 
-Built with help from Claude Code (Anthropic). At runtime Sherpa uses models on Amazon Bedrock and Amazon Polly. Open-source libraries: FastAPI, Pydantic, SQLAlchemy, Alembic, pgvector, scikit-learn, httpx, boto3, Next.js, React, Tailwind CSS, Framer Motion, Shiki, Mermaid, Tauri and others. Demo repository: [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) (MIT). No API keys are committed.
-
-## License
-
-[MIT](LICENSE) © 2026 Raza Shaikh
 
 run command :
 cd services/api
